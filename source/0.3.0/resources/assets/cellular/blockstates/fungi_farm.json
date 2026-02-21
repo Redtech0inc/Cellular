@@ -1,6 +1,0 @@
-{
-    "variants": {
-        "filled=false" : {"model": "cellular:block/fungi_farm"},
-        "filled=true" : {"model": "cellular:block/fungi_farm_filled"}
-    }
-}

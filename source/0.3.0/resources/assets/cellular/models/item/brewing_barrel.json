@@ -1,6 +1,0 @@
-{
-    "parent": "cellular:block/brewing_barrel",
-    "textures": {
-        "layer0": "cellular:block/brewing_barrel"
-    }
-}
