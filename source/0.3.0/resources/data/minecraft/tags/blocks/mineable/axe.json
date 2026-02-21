@@ -1,0 +1,7 @@
+{   
+    "replace": false,
+    "values": [
+        "cellular:brewing_barrel",
+        "cellular:fungi_farm"
+    ]
+}

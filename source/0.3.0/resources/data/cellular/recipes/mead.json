@@ -1,0 +1,14 @@
+{
+    "type": "cellular:brewing_barrel",
+    "input":{
+        "item": "minecraft:honey_bottle"
+    },
+    "modifier":{
+        "item": "minecraft:sugar"
+    },
+    "result":{
+        "item": "cellular:mead",
+        "count": 2
+    },
+    "time": 15000
+}

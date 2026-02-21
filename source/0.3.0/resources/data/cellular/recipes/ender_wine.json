@@ -1,0 +1,14 @@
+{
+    "type": "cellular:brewing_barrel",
+    "input":{
+        "item": "minecraft:chorus_fruit"
+    },
+    "modifier":{
+        "item": "minecraft:sugar"
+    },
+    "result":{
+        "item": "cellular:ender_wine",
+        "count": 1
+    },
+    "time": 15000
+}

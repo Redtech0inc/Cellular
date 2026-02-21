@@ -1,0 +1,96 @@
+{
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench by RedTech0",
+	"parent": "cellular:block/brewing_barrel",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "cellular:block/brewing_barrel",
+		"particle": "cellular:block/brewing_barrel"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 0],
+			"to": [16, 16, 16],
+			"faces": {
+				"north": {"uv": [0, 0, 8, 8], "texture": "#0"},
+				"east": {"uv": [0, 0, 8, 8], "texture": "#0"},
+				"south": {"uv": [0, 0, 8, 8], "texture": "#0"},
+				"west": {"uv": [0, 0, 8, 8], "texture": "#0"},
+				"up": {"uv": [8, 16, 0, 8], "texture": "#0"},
+				"down": {"uv": [16, 0, 8, 8], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7.5, 16, 7.5],
+			"to": [8.5, 22, 8.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [7.5, 16, 7.5]},
+			"faces": {
+				"north": {"uv": [8, 9.5, 8.5, 12], "texture": "#0"},
+				"east": {"uv": [8, 9.5, 8.5, 12], "texture": "#0"},
+				"south": {"uv": [8, 9.5, 8.5, 12], "texture": "#0"},
+				"west": {"uv": [8, 9.5, 8.5, 12], "texture": "#0"},
+				"up": {"uv": [9, 10, 8.5, 9.5], "texture": "#0"},
+				"down": {"uv": [9, 9.5, 8.5, 10], "texture": "#0"}
+			}
+		},
+		{
+			"from": [7, 18, 7],
+			"to": [9, 21, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [8, 18, 7]},
+			"faces": {
+				"north": {"uv": [8, 8, 9, 9.5], "texture": "#0"},
+				"east": {"uv": [8, 8, 9, 9.5], "texture": "#0"},
+				"south": {"uv": [8, 8, 9, 9.5], "texture": "#0"},
+				"west": {"uv": [8, 8, 9, 9.5], "texture": "#0"},
+				"up": {"uv": [10, 10, 9, 9], "texture": "#0"},
+				"down": {"uv": [10, 8, 9, 9], "texture": "#0"}
+			}
+		}
+	],
+	"gui_light": "front",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [68, 0, 0],
+			"translation": [-0.25, 1, 0.5],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [68, 0, 0],
+			"translation": [-0.25, 1, 0.5],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"firstperson_righthand": {
+			"translation": [0.25, 1.75, -0.25],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"firstperson_lefthand": {
+			"translation": [0.25, 1.75, -0.25],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"ground": {
+			"translation": [0, 1.75, 0],
+			"scale": [0.25, 0.25, 0.25]
+		},
+		"gui": {
+			"rotation": [32, 44, 0],
+			"translation": [0, 0.25, 0],
+			"scale": [0.65, 0.65, 0.65]
+		}
+	},
+	"groups": [
+		{
+			"name": "Barrel",
+			"origin": [8, 8, 8],
+			"color": 0,
+			"children": [
+				0,
+				{
+					"name": "gasClough",
+					"origin": [0, 0, 0],
+					"color": 0,
+					"children": [1, 2]
+				}
+			]
+		}
+	]
+}
