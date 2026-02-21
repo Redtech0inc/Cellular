@@ -1,0 +1,14 @@
+{
+    "type": "cellular:brewing_barrel",
+    "input":{
+        "item": "minecraft:potato"
+    },
+    "modifier":{
+        "item": "minecraft:sugar"
+    },
+    "result":{
+        "item": "cellular:vodka",
+        "count": 1
+    },
+    "time": 16000
+}

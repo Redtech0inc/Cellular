@@ -1,0 +1,14 @@
+{
+    "type": "cellular:brewing_barrel",
+    "input":{
+        "item": "minecraft:wheat"
+    },
+    "modifier":{
+        "item": "minecraft:sugar"
+    },
+    "result":{
+        "item": "cellular:beer",
+        "count": 1
+    },
+    "time": 6000
+}
