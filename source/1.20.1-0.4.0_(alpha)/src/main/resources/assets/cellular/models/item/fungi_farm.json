@@ -1,0 +1,6 @@
+{
+    "parent": "cellular:block/fungi_farm",
+    "textures": {
+        "layer0": "cellular:block/fungi_farm"
+    }
+}

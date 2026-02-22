@@ -1,0 +1,14 @@
+{
+    "type": "cellular:brewing_barrel",
+    "input":{
+        "item": "minecraft:golden_apple"
+    },
+    "modifier":{
+        "item": "minecraft:sugar"
+    },
+    "result":{
+        "item": "cellular:golden_apple_cider",
+        "count": 1
+    },
+    "time": 18000
+}
