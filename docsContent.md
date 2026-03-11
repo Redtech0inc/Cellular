@@ -1,3 +1,3 @@
 # Content of the API docs
 
-- [Knoledge & Basics](docs/Basics.md)
+- [Needed knowledge & Basics](docs/Basics.md)
