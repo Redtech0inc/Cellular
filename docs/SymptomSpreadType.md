@@ -1,18 +1,18 @@
 # SymptomSpreadType
 SymptomSpreadType in an interface which is used to express certain spread behaviour it has methods to spread, get if a entity is targetable and all targets in a Entity's area, ofcourse all abstract.
 
-## Constructor:
+## spread
 
 ```java
 public void spread(Level level, Symptom symptom, int severity, int randomNum, DiseaseContext ctx, Disease disease)
 ```
-given arguments:
+arguments:
 
-- level : this is the level of the infected Entity
+- level : this is the world/level of the infected entity
 - symptom : this is the symptom attempting to spread
 - severity : this is the severity of the given symptom
 - randomNum : this is a random integer whose range is defined by the symptom
-- ctx : this is some more context of the operation for more info click the link under `see also`
+- ctx : this is some more context of the operation
 - disease : this is the disease who the symptom belongs to
 
 also see: 
@@ -20,3 +20,24 @@ also see:
 - [DiseaseContext](DiseaseContext.md)
 
 <b>Note: it is notable that when programing this you should use some randomness (this is why random num is provided) to make it look more natural and not Computer simulated</b>
+
+## canApply
+
+```java
+public boolean canApply(Level level, Symptom symptom, int severity, int randomNum, DiseaseContext ctx)
+```
+arguments:
+
+- level : this is the world/level of the infected entity
+- symoptom : this is a symptom (can be used to fetch values or do behaviour symptom specific)
+- severity : this is the severity ofd the given symptom
+- randomNum this is a randomNumber whose range may or may not be influenced by the symptom (this depends on the developer calling this method (it is advised to always use the symptoms defined range as this can evade errors))
+- ctx : this is the context in the use case
+
+returns:
+
+-ture if the SymptomSpreadType can apply the symptom with the given context
+
+also see:
+
+- [DiseaseContext](DiseaseContext.md)
