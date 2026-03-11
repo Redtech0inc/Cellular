@@ -12,6 +12,6 @@ arguments:
 
 - (before 0.5.0) use Enum with set behaviour (not expandable)
 
-see alos:
+also see:
 
 - [SymptomSpreadType](SymptomSpreadType.md)
