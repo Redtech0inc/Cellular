@@ -10,6 +10,8 @@ arguments:
 
 - RegistryObject<SpreadType> spreadType : this is the registryobject of a spread type which dictates how a symptom may spread in its souroundings. the reason this is a registryObject and not just a SpreadType is because when a symptom gets instanced it is to sson in the registries lifecycle so the class fetches the value later upon request
 
+- (before 0.5.0) use Enum with set behaviour (not expandable)
+
 see alos:
 
 - [SpreadTypes](SpreadTypes.md)
