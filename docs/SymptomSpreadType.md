@@ -72,6 +72,6 @@ also see:
 
 this was an Enum with set behaviours
 
-- WATER_BORNE
-- TOUCH_BORNE
-- AIR_BORNE
+- WATER_BORNE -> no behaviour implemented
+- TOUCH_BORNE -> will put it self in tag form on an item with a expiry date too
+- AIR_BORNE -> attempts to spread to all entities in a certain radius with a setg chance of succeding
