@@ -1,6 +1,6 @@
 # DiseaseContext
 
-this is a record containing importaint info about targeted entities, Disease and Diseasebehaviour values
+this is a record containing importaint info about the targeted entity, Disease and Diseasebehaviour values
 
 ## Versions
 
