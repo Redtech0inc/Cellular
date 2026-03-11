@@ -1,4 +1,5 @@
 # Content of the API docs
 
 - [Needed knowledge & Basics](docs/Basics.md)
-- [Symptoms & Spreading](docs/Symptoms.md)
+- [SpreadTypes](docs/SpreadTypes.md)
+- [Symptoms](docs/Symptoms.md)
