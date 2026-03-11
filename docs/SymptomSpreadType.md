@@ -1,7 +1,7 @@
 # SymptomSpreadType
 SymptomSpreadType in an interface which is used to express certain spread behaviour it has methods to spread, get if a entity is targetable and all targets in a Entity's area, ofcourse all abstract.
 
-## Version
+## Versions
 
 -  [0.5.0](#050)
 -  [below 0.5.0](#below-050)
