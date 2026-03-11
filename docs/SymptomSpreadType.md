@@ -21,10 +21,6 @@ arguments:
 - ctx : this is some more context of the operation
 - disease : this is the disease who the symptom belongs to
 
-also see: 
-
-- [DiseaseContext](DiseaseContext.md)
-
 <b>Note: it is notable that when programing this you should use some randomness (this is why random num is provided) to make it look more natural and not Computer simulated</b>
 
 ### canApply
@@ -44,10 +40,6 @@ returns:
 
 true if the SymptomSpreadType can apply the symptom with the given context
 
-also see:
-
-- [DiseaseContext](DiseaseContext.md)
-
 ### getPossibleTargets
 
 ```java
@@ -64,10 +56,6 @@ returns:
 
 a list of possible targets for the given context
 
-also see:
-
-- [DiseaseContext](DiseaseContext.md)
-
 ## below 0.5.0
 
 this was an Enum with set behaviours
@@ -75,3 +63,7 @@ this was an Enum with set behaviours
 - WATER_BORNE -> no behaviour implemented
 - TOUCH_BORNE -> will put it self in tag form on an item with a expiry date too
 - AIR_BORNE -> attempts to spread to all entities in a certain radius with a setg chance of succeding
+
+## also see
+
+- [DiseaseContext](DiseaseContext.md)
