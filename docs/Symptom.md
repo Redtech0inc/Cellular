@@ -21,7 +21,7 @@ arguments:
 ```java
 public Symptom(SpreadType spreadType);
 ```
-arguemtns:
+arguments:
 
 -spreadType : this a Enum value from SymptomSpreadTypes.java which can give it 1 of 2 implemented behaviours
 
