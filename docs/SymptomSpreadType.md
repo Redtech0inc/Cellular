@@ -36,7 +36,7 @@ arguments:
 
 returns:
 
--ture if the SymptomSpreadType can apply the symptom with the given context
+true if the SymptomSpreadType can apply the symptom with the given context
 
 also see:
 
@@ -57,3 +57,7 @@ arguments:
 returns:
 
 a list of possible targets for the given context
+
+also see:
+
+- [DiseaseContext](DiseaseContext.md)
