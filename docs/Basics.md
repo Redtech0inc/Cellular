@@ -7,3 +7,6 @@ I developed Cellular in the default Minecraft forge development mappings so you 
 ## Knowledge
 what you should know how to do
 <li> Inheritance </li>
+<li> Lambda </li>
+<li> Collections </li>
+<li> Regsitry use</li>
