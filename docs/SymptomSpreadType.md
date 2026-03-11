@@ -41,3 +41,19 @@ returns:
 also see:
 
 - [DiseaseContext](DiseaseContext.md)
+
+## getPossibleTargets
+
+```java
+public List<LivingEntity> getPossibleTargets(Level level, Symptom symptom, int severity, DiseaseContext ctx)
+```
+arguments:
+
+- level : this is the world/level that the checking entity is on
+- symptom : this is the symptom that can bve used for the targeting behaviour
+- severity : this is the severity of the given symptom
+- ctx : this is the context of the situation in which the check happens
+
+returns:
+
+a list of possible targets for the given context
