@@ -1,7 +1,13 @@
 # SymptomSpreadType
 SymptomSpreadType in an interface which is used to express certain spread behaviour it has methods to spread, get if a entity is targetable and all targets in a Entity's area, ofcourse all abstract.
 
-## spread
+## Version
+
+-  [0.5.0](#050)
+-  [below 0.5.0](#below-050)
+
+## 0.5.0
+### spread
 
 ```java
 public void spread(Level level, Symptom symptom, int severity, int randomNum, DiseaseContext ctx, Disease disease)
@@ -21,7 +27,7 @@ also see:
 
 <b>Note: it is notable that when programing this you should use some randomness (this is why random num is provided) to make it look more natural and not Computer simulated</b>
 
-## canApply
+### canApply
 
 ```java
 public boolean canApply(Level level, Symptom symptom, int severity, int randomNum, DiseaseContext ctx)
@@ -42,7 +48,7 @@ also see:
 
 - [DiseaseContext](DiseaseContext.md)
 
-## getPossibleTargets
+### getPossibleTargets
 
 ```java
 public List<LivingEntity> getPossibleTargets(Level level, Symptom symptom, int severity, DiseaseContext ctx)
@@ -61,3 +67,11 @@ a list of possible targets for the given context
 also see:
 
 - [DiseaseContext](DiseaseContext.md)
+
+## below 0.5.0
+
+this was an Enum with set behaviours
+
+- WATER_BORNE
+- TOUCH_BORNE
+- AIR_BORNE
