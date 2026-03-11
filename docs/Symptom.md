@@ -24,7 +24,7 @@ public Symptom(SpreadType spreadType);
 ```
 arguments:
 
--spreadType : this a Enum value from SymptomSpreadTypes.java which can give it 1 of 2 implemented behaviours
+- spreadType : this a Enum value from SymptomSpreadTypes.java which can give it 1 of 2 implemented behaviours
 
 ### onUpdate
 this method gets called when the DiseaseBehaviour holding this disease chnages it's severity value in the map.
