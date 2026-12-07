@@ -16,7 +16,7 @@ This is not a full list yet since this is kind of a test to explore the waters
 - an API to integrate into the frame work (docs are currently a WIP though)
 
 ## Preview Videos (will come out with the full version)
-- [trailer/preview](#cellular-beta)<br>
-- [dev log video](#cellular-beta)<br>
+- [trailer/preview](#cellular-beta) (currently not available)<br>
+- [dev log video](#cellular-beta) (currently not available)<br>
 
 ##### you can @ me on youtube (`@RedTech-Coding`) or write me on discord if you have a good video you want to be here
