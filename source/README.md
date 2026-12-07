@@ -7,6 +7,7 @@ fork your desired version of Cellular and start modifing under the Apache 2.0 li
 
 **[view folder](https://github.com/Redtech0inc/Cellular/tree/main/source/0.3.0_(alpha))** <br>
 - very early version of Cellular many things not yet made for API integration
+- doesn't even have a version attached (it's for forge 47.3.33 1.20.1 like the other alphas)
 
 # 1.20.1-0.4.0_(alpha)
 
