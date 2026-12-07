@@ -5,7 +5,7 @@ here you can download the jars if you need to<br>
 
 ## 0.3.0 (alpha)
 
-**[view jar](https://github.com/Redtech0inc/Cellular/main/jars/cellular-0.3.0_(alpha).jar)** <br>
+**[view jar](https://github.com/Redtech0inc/Cellular/blob/main/jars/cellular-0.3.0%20(alpha).jar)** <br>
 [view srouce](https://github.com/Redtech0inc/Cellular/tree/main/source/0.3.0_(alpha)) <br>
 
 ### Info
