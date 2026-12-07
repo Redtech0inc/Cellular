@@ -36,7 +36,7 @@ here you can download the jars if you need to<br>
 ## 0.6.0
 
 **[view jar](https://github.com/Redtech0inc/Cellular/edit/main/jars/cellular-1.20.1-0.6.0_(beta).jar)** <br>
-[view source]((https://github.com/Redtech0inc/Cellular/blob/main/source/1.20.1-0.6.0_(beta).zip)) <br>
+[view source](https://github.com/Redtech0inc/Cellular/blob/main/source/1.20.1-0.6.0_(beta).zip)) <br>
 
 ### Info
 #### MC
