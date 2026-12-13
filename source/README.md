@@ -24,3 +24,8 @@ fork your desired version of Cellular and start modifing under the Apache 2.0 li
 - first Forge & Modrinth release
 - relatively large api
 - source from now on as Zip folder to make managing easier
+
+# 1.20.1-0.6.1_beta
+**[view zip](https://github.com/Redtech0inc/Cellular/blob/main/source/1.20.1-0.6.0_(beta).zip)** <br>
+- added JEI compat
+- added clear API package
